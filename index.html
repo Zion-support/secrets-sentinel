@@ -39,9 +39,16 @@ footer{{border-top:1px solid var(--line);padding:38px 0;color:#8793ac;font-size:
 footer a{{color:#b9a4f7;text-decoration:none;margin-right:16px}}
 .badge{{display:inline-block;background:rgba(16,185,129,.15);border:1px solid rgba(16,185,129,.4);color:#34d399;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:600}}
 </style>
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/secrets-sentinel/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/pt/secrets-sentinel/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/es/secrets-sentinel/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/fr/secrets-sentinel/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/de/secrets-sentinel/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/secrets-sentinel/">
+<style>.zion-overview-languages{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem 1rem;max-width:70rem;margin:1.5rem auto;padding:.75rem 1rem}.zion-overview-languages a{margin:0}</style>
 </head>
 <body>
-<header class="nav"><div class="wrap navin"><a class="brand" href="https://ziontechgroup.com/">Zion Tech Group</a><nav><a href="https://ziontechgroup.com/services/">Services</a><a href="https://ziontechgroup.com/#app-network">App Network</a><a href="https://ziontechgroup.com/blog/">Blog</a><a class="cta" href="https://ziontechgroup.com/discovery/">Discovery $99</a></nav></div></header>
+<header class="nav"><div class="wrap navin"><a class="brand" href="https://ziontechgroup.com/">Zion Tech Group</a><nav><a href="https://ziontechgroup.com/services/">Services</a><a href="https://ziontechgroup.com/#app-network">App Network</a><a href="https://ziontechgroup.com/blog/">Blog</a><a class="cta" href="https://ziontechgroup.com/en/discovery/#dq">Free online Discovery</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap">
 <span class="badge">Part of the Zion App Network</span>
@@ -70,6 +77,7 @@ footer a{{color:#b9a4f7;text-decoration:none;margin-right:16px}}
 <p style="margin-top:24px"><a href="https://ziontechgroup.com/" style="color:#22d3ee">← Back to ziontechgroup.com</a> · <a href="https://ziontechgroup.com/services/" style="color:#22d3ee">All services</a> · <a href="https://ziontechgroup.com/plans/" style="color:#22d3ee">Plans</a></p>
 </div></section>
 </main>
+<nav class="zion-overview-languages" aria-label="App overview language"><span>App overview</span> <a href="https://ziontechgroup.com/secrets-sentinel/" lang="en" hreflang="en" aria-current="page">English</a> <a href="https://ziontechgroup.com/pt/secrets-sentinel/" lang="pt-BR" hreflang="pt-BR">Português</a> <a href="https://ziontechgroup.com/es/secrets-sentinel/" lang="es" hreflang="es">Español</a> <a href="https://ziontechgroup.com/fr/secrets-sentinel/" lang="fr" hreflang="fr">Français</a> <a href="https://ziontechgroup.com/de/secrets-sentinel/" lang="de" hreflang="de">Deutsch</a></nav>
 <footer><div class="wrap">© 2026 Zion Tech Group · Secrets Sentinel · <a href="https://ziontechgroup.com/about/">About</a><a href="https://ziontechgroup.com/contact/">Contact</a><a href="https://ziontechgroup.com/privacy/">Privacy</a><a href="https://github.com/Zion-support/secrets-sentinel">Source on GitHub</a></div></footer>
 <script>function run(){var t=document.getElementById('p').value.toLowerCase();var o=document.getElementById('o');if(!t.trim()){o.style.display='block';o.textContent='Describe your scenario first.';return}var out='SECRETS SENTINEL REPORT\n================\n\n';var found=0;if(/sk-[a-z0-9]/.test(t)){out+='[FOUND] OpenAI-style key detected - rotate immediately and move to env manager.\n';found++}
 if(/akia[0-9a-z]/.test(t)){out+='[FOUND] AWS access key pattern - rotate in IAM and enable MFA.\n';found++}
